@@ -1,5 +1,4 @@
 * [修改wiki前请看!!](https://github.com/onederbuy/fontend-roadmap/wiki/wiki-guide)
-* [test](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide/javascript)
 * [前端库]()
   - [gulp](https://github.com/onederbuy/fontend-roadmap/wiki/library__gulp)
   - [webpack](https://github.com/onederbuy/fontend-roadmap/wiki/library__webpack)

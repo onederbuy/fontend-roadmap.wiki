@@ -5,7 +5,6 @@
   - [webpack](https://github.com/onederbuy/fontend-roadmap/wiki/library__webpack)
 * [经验总结](https://github.com/onederbuy/fontend-roadmap/wiki/experience-sum-up)
 * [前端开发规范]()
-  - [JS规范](https://github.com/onederbuy/fontend-roadmap/wiki/JS%E8%A7%84%E8%8C%83)
   - [JavaScript](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__javascript)
   - [CSS](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__css)
 * [网站收集](https://github.com/onederbuy/fontend-roadmap/wiki/website-collection)

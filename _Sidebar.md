@@ -7,4 +7,5 @@
 * [前端开发规范]()
   - [JavaScript](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__javascript)
   - [CSS](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__css)
+  - [HTML](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__html)
 * [网站收集](https://github.com/onederbuy/fontend-roadmap/wiki/website-collection)

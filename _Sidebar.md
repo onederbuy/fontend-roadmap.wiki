@@ -1,6 +1,6 @@
 * [Home](https://github.com/onederbuy/fontend-roadmap/wiki/Home)
 * [修改wiki前请看!!](https://github.com/onederbuy/fontend-roadmap/wiki/wiki-guide)
-* [前端库]()
+* [前端开发工具]()
   - [gulp](https://github.com/onederbuy/fontend-roadmap/wiki/library__gulp)
   - [webpack](https://github.com/onederbuy/fontend-roadmap/wiki/library__webpack)
 * [经验总结](https://github.com/onederbuy/fontend-roadmap/wiki/experience-sum-up)
@@ -9,3 +9,4 @@
   - [CSS](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__css)
   - [HTML](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__html)
 * [网站收集](https://github.com/onederbuy/fontend-roadmap/wiki/website-collection)
+* [vscode 插件推荐](https://github.com/onederbuy/fontend-roadmap/wiki/vscode-plugins)

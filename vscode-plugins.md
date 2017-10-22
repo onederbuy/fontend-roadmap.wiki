@@ -1,11 +1,14 @@
 # vscode 插件推荐
 
+## [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+Beautify javascript, JSON, CSS, Sass, and HTML in Visual Studio Code. 🌺
+
 ## [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 在一个文件内各个地方快速跳转 🤠
 
 ## [cssrem](https://marketplace.visualstudio.com/items?itemName=cipchk.cssrem)
 px -> rem 🎃
-* 需要设置 `cssrem.rootFontSize` *
+需要设置 `cssrem.rootFontSize`
 
 ## [Document This](https://marketplace.visualstudio.com/items?itemName=joelday.docthis)
 给js文件内的函数加注释

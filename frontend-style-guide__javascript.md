@@ -4,9 +4,11 @@
 
 ## 导航
 - [命名](#giveName)
-- [变量](#variable)
 - [缩进](#indent)
 - [行尾换行符](#lineBreak)
+- [变量](#variable)
+- [对象](#object)
+- [数组](#array)
 
 - [](#)
 
@@ -35,6 +37,171 @@
 ## <a name="lineBreak">行尾换行符</a>
 - `\r\n`
 
-vscode setting: `"files.eol": "\r\n",`
+> vscode setting: `"files.eol": "\r\n",`
+
+## <a name="variable">变量</a>
+- 对引用变量以及常量使用 `const`
+
+> 避免重新赋值
+
+```js
+// bad
+var a = 1;
+var b = 2;
+
+// good
+const a = 1;
+const b = 2;
+```
+
+- 如果想对变量重新赋值, 使用 `let` 而不是 `var`
+
+- 注意 `let` 和 `const` 是块级作用域
+
+## <a name="object">对象</a>
+
+- 创建对象的时候使用对象字面量
+```js
+// bad
+const item = new Object();
+
+// good
+const item = {};
+```
+
+- 使用可计算属性名
+```js
+function getKey(k) {
+  return `a key named ${k}`;
+}
+
+// bad
+const obj = {
+  id: 5,
+  name: 'San Francisco',
+};
+obj[getKey('enabled')] = true;
+
+// good
+const obj = {
+  id: 5,
+  name: 'San Francisco',
+  [getKey('enabled')]: true,
+};
+```
+
+- 使用方法缩写
+```js
+// bad
+const atom = {
+  value: 1,
+
+  addValue: function (value) {
+    return atom.value + value;
+  },
+};
+
+// good
+const atom = {
+  value: 1,
+
+  addValue(value) {
+    return atom.value + value;
+  },
+};
+```
+
+- 使用属性值缩写
+```js
+const lukeSkywalker = 'Luke Skywalker';
+
+// bad
+const obj = {
+  lukeSkywalker: lukeSkywalker,
+};
+
+// good
+const obj = {
+  lukeSkywalker,
+};
+```
+
+- 缩写的属性应该放在对象声明开头
+```js
+const anakinSkywalker = 'Anakin Skywalker';
+const lukeSkywalker = 'Luke Skywalker';
+
+// bad
+const obj = {
+  episodeOne: 1,
+  twoJediWalkIntoACantina: 2,
+  lukeSkywalker,
+  episodeThree: 3,
+  mayTheFourth: 4,
+  anakinSkywalker,
+};
+
+// good
+const obj = {
+  lukeSkywalker,
+  anakinSkywalker,
+  episodeOne: 1,
+  twoJediWalkIntoACantina: 2,
+  episodeThree: 3,
+  mayTheFourth: 4,
+};
+```
+
+- 属性名只有在使用非法标识符的时候使用引号
+```js
+// bad
+const bad = {
+  'foo': 3,
+  'bar': 4,
+  'data-blah': 5,
+};
+
+// good
+const good = {
+  foo: 3,
+  bar: 4,
+  'data-blah': 5,
+};
+```
+
+- 不要直接使用 `object.prototype` 上的方法, 比如 `hasOwnProperty`
+> 因为这些方法可能会被覆盖重新
+
+```js
+// bad
+console.log(object.hasOwnProperty(key));
+
+// good
+console.log(Object.prototype.hasOwnProperty.call(object, key));
+
+// 也可以缓存起来
+// best
+const has = Object.prototype.hasOwnProperty; // cache the lookup once, in module scope.
+/* or */
+import has from 'has';
+// ...
+console.log(has.call(object, key));
+```
+
+- 使用 spread 操作符而不是 `Object.assign` 方法
+```js
+// bad
+const original = { a: 1, b: 2 };
+const copy = Object.assign({}, original, { c: 3 }); // copy => { a: 1, b: 2, c: 3 }
+
+// good
+const original = { a: 1, b: 2 };
+const copy = { ...original, c: 3 }; // copy => { a: 1, b: 2, c: 3 }
+
+const { a, ...noA } = copy; // noA => { b: 2, c: 3 }
+```
+
+## <a name="array">数组</a>
+
 
 ## <a name=""></a>

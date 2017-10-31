@@ -3,6 +3,7 @@
 **如果你使用 ES5 请看: [ES5规范](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__javascript-es5)**
 
 ## 导航
+- [vscode eslint](#vscode-eslint)
 - [命名](#giveName)
 - [缩进](#indent)
 - [行尾换行符](#lineBreak)
@@ -11,6 +12,29 @@
 - [数组](#array)
 
 - [](#)
+
+## <a name="vscode-eslint">vscode eslint 结合</a>
+1. 安装eslint npm包, 命令行执行:
+参考: https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb-base
+```bash
+(
+  export PKG=eslint-config-airbnb-base;
+  npm info "$PKG@latest" peerDependencies --json | command sed 's/[\{\},]//g ; s/: /@/g' | xargs npm install --save-dev "$PKG@latest"
+)
+```
+
+2. 项目根目录添加 `.eslintrc` 文件, 写入:
+```json
+{
+  "extends": "airbnb-base"
+}
+```
+
+3. 在 vscode 里安装插件: `ESLint`
+`ESLint` 插件介绍: https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+
+4. shift + cmd + p 执行 `ESLint: Enable ESLint`, 选择当前项目
+
 
 ## <a name="giveName">命名</a>
 - 文件夹命名
@@ -202,6 +226,50 @@ const { a, ...noA } = copy; // noA => { b: 2, c: 3 }
 ```
 
 ## <a name="array">数组</a>
+- 使用字面量语法
+```js
+// bad
+const items = new Array();
 
+// good
+const items = [];
+```
+
+- 使用 `push` 方法, 而不是直接对数组进行赋值
+```js
+const someStack = [];
+
+// bad
+someStack[someStack.length] = 'abracadabra';
+
+// good
+someStack.push('abracadabra');
+```
+
+- 使用 spread 操作符 `...` 复制数组
+```js
+// bad
+const len = items.length;
+const itemsCopy = [];
+let i;
+
+for (i = 0; i < len; i += 1) {
+  itemsCopy[i] = items[i];
+}
+
+// good
+const itemsCopy = [...items];
+```
+
+- 转换一个 array-like 对象成数组, 使用 `...`
+```js
+const foo = document.querySelectorAll('.foo');
+
+// good
+const nodes = Array.from(foo);
+
+// best
+const nodes = [...foo];
+```
 
 ## <a name=""></a>

@@ -12,3 +12,4 @@
   - [HTML](https://github.com/onederbuy/fontend-roadmap/wiki/frontend-style-guide__html)
 * [网站收集](https://github.com/onederbuy/fontend-roadmap/wiki/website-collection)
 * [vscode 插件推荐](https://github.com/onederbuy/fontend-roadmap/wiki/vscode-plugins)
+* [前端人才招聘](https://github.com/onederbuy/fontend-roadmap/wiki/%E5%89%8D%E7%AB%AF%E4%BA%BA%E6%89%8D%E6%8B%9B%E8%81%98)

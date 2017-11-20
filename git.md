@@ -1,8 +1,8 @@
 # git
 - **初始化Git工程目录**   
-  1. 创建项目目录
+  1.   创建项目目录
      `mkdir {project_dir}`
-  2. 初始化Git仓库
+  2.   初始化Git仓库
      切换到想创建git项目的目录，`git init`初始化一个git仓库
   3. 查看当前Git项目信息
      `git ls`查看当前目录下的git项目

@@ -14,7 +14,7 @@
 * [vscode 插件推荐](https://github.com/onederbuy/fontend-roadmap/wiki/vscode-plugins)
 * 工具
   - Git
-    * [分支命名规范](https://github.com/onederbuy/fontend-roadmap/wiki/Tools-Git-%E5%BC%80%E5%88%86%E6%94%AF%E8%A7%84%E8%8C%83)
+    * [分支命名规范](https://github.com/onederbuy/fontend-roadmap/wiki/%E5%88%86%E6%94%AF%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83)
     * [新手入门](https://github.com/onederbuy/fontend-roadmap/wiki/git)
 * 框架
   - React

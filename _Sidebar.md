@@ -15,6 +15,6 @@
 * 工具
   - Git
     * [分支命名规范](https://github.com/onederbuy/fontend-roadmap/wiki/Tools-Git-%E5%BC%80%E5%88%86%E6%94%AF%E8%A7%84%E8%8C%83)
+    * [git](https://github.com/onederbuy/fontend-roadmap/wiki/git)
 * [前端人才招聘](https://github.com/onederbuy/fontend-roadmap/wiki/%E5%89%8D%E7%AB%AF%E4%BA%BA%E6%89%8D%E6%8B%9B%E8%81%98)
   - [面试题目](https://github.com/onederbuy/fontend-roadmap/wiki/%E9%9D%A2%E8%AF%95%E9%A2%98%E7%9B%AE)
-* [git](https://github.com/onederbuy/fontend-roadmap/wiki/git)

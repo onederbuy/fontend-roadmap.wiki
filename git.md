@@ -52,3 +52,10 @@
   - 查看相关情况 `git stash list`
 - **查看几个分支的更改的不同**
   - `git diff {本地分支名} {远程分支名}`
+- **查看分支历史记录**
+  - `git log` 按项目时间轴生成各个提交记录产生的id、author、date、及commit携带的信息，如果想要得到更加精简的信息，可加上`--pretty=oneline`参数
+- **版本回退**
+  - 通过命令`git reset --hard HEAD^`回退到上一个版本，HEAD指代当前版本，上一个即HEAD^，上上个即HEAD^^，依次类推，可用数字指如HEAD~100
+  - 通过`git log`查询得到的commit id，指代的是每个提交的版本，可通过命令`git reset --hard {commit id}`， 回到指定的版本
+ - **找到未来版本**
+   - 如果版本回退后还想找回未来的版本，还可以通过`git reset {commit id}`重返未来版本，这时需要找回未来版本的commit id，可用命令`git reflog`查找执行的命令历史，从中找到未来版本的commit id

@@ -7,7 +7,7 @@
   3. 查看当前Git项目信息
      `git ls`查看当前目录下的git项目
 - **创建项目**    
-  - 克隆代码:url有两张形式————https，ssh    
+  - 克隆代码:url有两种形式————https，ssh    
      `git clone {url}`
   - 创建自己的项目
 - **创建本地分支**

@@ -10,13 +10,11 @@
   - 克隆代码:url有两种形式————https，ssh    
      `git clone {url}`
   - 创建自己的项目
-- **创建本地分支**
-  - `git checkout {分支名}`
+- **创建并切换到当前分支**
+  - `git checkout -b {本地分支名}`
 - **创建远程分支**
   - 当远程不存在本地当前分支时在push前可创建远程相对应的分支
     - `git push --set-upstream origin {分支名}`
-- **切换当前分支**
-  - `git checkout -b {本地分支名} origin {远程分支名}`
 - **项目更改完成到提交过程**
   - 本地更改
   - 暂存
